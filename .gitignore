@@ -1,0 +1,11 @@
+# sistema
+.DS_Store
+
+# Jupyter e Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# dados baixados localmente (o notebook baixa a base pela internet)
+/dados/
+*.zip
